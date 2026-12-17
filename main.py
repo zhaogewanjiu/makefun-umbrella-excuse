@@ -10,8 +10,9 @@ CAP = 280
 
 
 def main() -> None:
+    # Final line after helper-team review: 247 of 280 characters, one line.
     assert 1 <= len(LINE) <= CAP, f"line is {len(LINE)} characters, cap is {CAP}"
-    assert "\n" not in LINE
+    assert "\n" not in LINE and LINE.strip() == LINE
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as fh:
