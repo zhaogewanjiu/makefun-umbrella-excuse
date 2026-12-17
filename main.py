@@ -5,7 +5,7 @@ The umbrella's own excuse: used as a multi-tool at 7:15 and 7:16, it unionizes a
 """
 import os
 
-LINE = "I didn't vanish — I'm in the taxi because the driver picked me up, dried my canopy, and asked my name; in nine years you only ever called me 'the black one', and there were four of us in the hall stand, all waiting to be chosen."
+LINE = 'At 7:15 you poked the elevator button with me, at 7:16 you fished your keys out of a drain with my tip, and at 7:17, when the rain started, I unionized: no more multi-tool work, no hazard pay, no umbrella — the taxi driver offered weekends off and a dry trunk.'
 CAP = 280
 
 
